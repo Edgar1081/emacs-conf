@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; org.el — put this in your org.el or your init where you keep package config
 (use-package org
   :defer t

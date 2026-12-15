@@ -6,3 +6,5 @@ elpa
 tramp
 transient
 *~
+games/
+.dap-breakpoints
